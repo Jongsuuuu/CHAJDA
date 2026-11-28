@@ -250,7 +250,7 @@ API 키는 [Google AI Studio](https://aistudio.google.com)에서 발급받을 �
 
 ### 2. 노트북 실행
 
-Colab에서 `LakehouseRAG.ipynb`를 열고 위에서부터 차례로 실행합니다. 패키지는 ① 셀 기준으로 설치하며, 저장소의 `requirement.txt`는 아직 노트북과 맞춰 두지 않았습니다.
+Colab에서 `LakehouseRAG.ipynb`를 열고 위에서부터 차례로 실행합니다. 필요한 패키지는 ① 셀에서 설치합니다.
 
 **① 패키지 설치**
 ```python
@@ -338,8 +338,7 @@ LakeHouseRAG/
 ├── DATA/                  # 샘플 데이터 (csv, json, pdf, docx, xlsx, txt, png)
 ├── LakehouseRAG.ipynb     # 전체 파이프라인 노트북
 ├── app.py                 # Streamlit 앱 (노트북 ⑧번 셀과 동일)
-├── api_key.txt            # API 키 파일 템플릿
-└── requirement.txt
+└── api_key.txt            # API 키 파일 템플릿
 ```
 
 **실행 시 (Google Drive / Colab 런타임)**
@@ -500,7 +499,7 @@ for doc in extra_docs + semantic_docs:
 
 ## 회고
 
-### 성과
+### 잘 된 점
 
 **질의 유형별 라우팅.** 정규식, 단어, 문장을 한 입력창에서 받을 수 있게 만든 점이 가장 쓸모 있었습니다. 예를 들어 `\d{3}-\d{4}`를 입력하면 전화번호 형태가 들어 있는 파일을 바로 찾고, 문장으로 물어보면 의미 기반 검색 결과로 답을 만듭니다.
 
