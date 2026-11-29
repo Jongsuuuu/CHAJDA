@@ -421,7 +421,8 @@ BM25는 형식으로 찾는 질의를 거의 처리하지 못했습니다. 정�
 
 최종 구성에서 요소를 하나씩 뺐을 때 hit@1이 얼마나 떨어지는지 쟀습니다. 리랭커가 후보 30개를 다시 정렬하면서 앞단 요소의 차이를 가려 버리기 때문에, 리랭커를 뺀 상태에서도 같은 실험을 반복했습니다.
 
-![구성 요소 제거 실험](docs/ablation_hit1.png)
+<img width="1980" height="684" alt="ablation_hit1" src="https://github.com/user-attachments/assets/62ffb3e4-5f6d-4cdf-9b50-d45938cfbc62" />
+
 
 | 제거한 요소 | 리랭커 사용 | 리랭커 미사용 |
 |---|---|---|
