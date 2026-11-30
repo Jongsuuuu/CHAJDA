@@ -234,7 +234,7 @@ PDF, 스캔 문서, 엑셀, 회의록, 영수증 이미지처럼 다양한 형�
 
 ### 5-3. 검색
 
-**라우터.** 질의를 세 유형으로 나눕니다. 기본은 규칙 기반이고, 비교용으로 LLM 기반 라우터도 구현했습니다.
+**라우터** 질의를 세 유형으로 나눕니다. 기본은 규칙 기반이고, 비교용으로 LLM 기반 라우터도 구현했습니다.
 
 - `regex`: 정규식을 직접 입력했거나, "전화번호가 들어간 문서 모두"처럼 정해진 형식(전화번호, 이메일, 사업자번호, 장애 번호, 프로젝트 번호, 오류 코드, 자산번호, 날짜)이 들어간 문서를 목록으로 요청한 경우
 - `question`: 물음표나 "알려줘", "얼마", "몇", "누구", "어떻게" 같은 질문 표현이 있는 자연어 질의
@@ -300,34 +300,36 @@ PDF, 스캔 문서, 엑셀, 회의록, 영수증 이미지처럼 다양한 형�
 Streamlit 앱은 노트북 14번 셀에서 실행되고, Cloudflare 터널 주소로 접속합니다.
 
 ### 6-1. 첫 화면: 검색 범위 설정과 예시 질문
-![Streamlit 첫 화면](docs/screenshots/01_app_home.png)
 
-> [캡처 1] 앱 첫 화면 전체입니다. 왼쪽 사이드바(검색 범위의 부서 폴더·파일 형식 선택, "최신본만 보기"와 "앞 대화 이어서 묻기" 토글, 전화번호·이메일 등 패턴 버튼)와 오른쪽의 "찾다" 로고, "검색 범위: 전체 문서" 표시, 예시 질문 버튼 4개가 모두 보이게 캡처합니다. 이 안내 문단은 캡처를 넣은 뒤 지웁니다.
+<img width="700" alt="캡1" src="https://github.com/user-attachments/assets/db53271a-dcbc-4477-96b9-33d68261e7d7" />
+
 
 ### 6-2. 근거가 붙은 답변: 원문 위치와 인용 확인까지 표시
-![근거가 붙은 답변](docs/screenshots/02_answer.png)
 
-> [캡처 2] "원격근무는 일주일에 몇 번까지 할 수 있어?"를 입력한 결과입니다. 결론(주 2회), 세부 내용, 근거 인용 옆의 ✓ 표시, 그 아래 "질문 검색 / 검색 시간 / 인용 원문 확인 100%" 표시, 관련 문서 카드에서 인사규정_v3.2.pdf에 붙은 "최신본" 배지가 한 화면에 들어오게 캡처합니다. 길면 답변부터 관련 문서 첫 카드까지만 담아도 됩니다.
+<img width="700" alt="캡2" src="https://github.com/user-attachments/assets/da1d2d73-fe89-4e01-bfa9-5725a6b2558c" />
+
 
 ### 6-3. 이어서 질문하기: 앞 대화를 반영한 구버전·최신본 비교
-![이어서 질문하기와 버전 비교](docs/screenshots/03_followup_version.png)
 
-> [캡처 3] "원격근무 승인은 누구한테 받아?"를 물은 뒤 "그럼 이전 버전에서는?"을 이어서 입력한 결과입니다. 답변 위의 '앞 대화를 반영해 "…"(으)로 찾았습니다' 문구, v3.1(본부장 승인)과 v3.2(팀장 승인)를 함께 보여 주는 답변, 관련 문서 카드의 "구버전"과 "최신본" 배지가 보이게 캡처합니다.
+<img width="700" alt="캡3 1" src="https://github.com/user-attachments/assets/4e6ce4bf-140a-432d-8272-8b45b742cfd0" />
+
+<img width="700" alt="캡3 2" src="https://github.com/user-attachments/assets/994cd2a9-56f6-4c79-92cd-55b94770fd4b" />
+
+
 
 ### 6-4. 패턴으로 문서 찾기: 전화번호가 들어간 문서 전체 목록
-![패턴 검색](docs/screenshots/04_pattern.png)
 
-> [캡처 4] 사이드바의 "전화번호" 버튼을 누른 결과입니다. "패턴과 일치하는 문자열 13건(3개 문서)을 찾았습니다" 문구, 매칭 목록, "패턴 검색" 표시, 관련 문서 카드에서 전화번호가 형광펜으로 강조된 부분이 보이게 캡처합니다.
+<img width="700" alt="캡4" src="https://github.com/user-attachments/assets/011c3a7f-e1f7-467b-82be-cfde5af371db" />
 
 ### 6-5. 오타 교정 제안: 문서에 없는 표현을 바로잡아 다시 검색
-![오타 교정 제안](docs/screenshots/05_typo.png)
 
-> [캡처 5] "정보보완정책 비밀번호 길이"를 입력한 결과입니다. 답변 위의 "'정보보완정책'은(는) 문서에 없는 표현입니다" 안내와 "'정보보안정책'(으)로 다시 찾기" 버튼이 보이게 캡처합니다.
+<img width="700" alt="캡5" src="https://github.com/user-attachments/assets/a0bea9fe-2711-4fb8-88bd-59fabdb34751" />
+
 
 ### 6-6. 답할 근거가 없는 질문: 추측 대신 확인 불가 안내
-![근거가 없는 질문](docs/screenshots/06_unanswerable.png)
 
-> [캡처 6] "2027년 매출 목표는 얼마야?"를 입력한 결과입니다. "제공된 문서에서 2027년 매출 목표에 관한 정보를 확인할 수 없습니다"라는 답변과 "참고용 검색 결과 (답변 근거 아님)" 목록이 보이게 캡처합니다. 근거가 없을 때 지어내지 않는다는 것을 보여 주는 화면입니다.
+<img width="700" alt="캡6" src="https://github.com/user-attachments/assets/738da347-b5ba-4c02-ae40-2e97a6750582" />
+
 
 
 ## 7. 평가 방법
@@ -370,7 +372,8 @@ Streamlit 앱은 노트북 14번 셀에서 실행되고, Cloudflare 터널 주�
 
 ### 8-1. 검색 방식 비교
 
-![검색 방식 비교](results/figures/retrieval_methods.png)
+<img width="700" alt="retrieval_methods" src="https://github.com/user-attachments/assets/1ff40fe2-0912-41d5-93dc-782312d8fdbf" />
+
 
 | 방식 | hit@1 | recall@5 | MRR@10 | nDCG@10 | 지연 p50 |
 |---|---|---|---|---|---|
@@ -425,7 +428,7 @@ BM25는 형식으로 찾는 질의를 거의 처리하지 못했습니다. 정�
 
 최종 구성에서 요소를 하나씩 뺐을 때 hit@1이 얼마나 떨어지는지 쟀습니다. 리랭커가 후보 30개를 다시 정렬하면서 앞단 요소의 차이를 가려 버리기 때문에, 리랭커를 뺀 상태에서도 같은 실험을 반복했습니다.
 
-<img width="1980" height="684" alt="ablation_hit1" src="https://github.com/user-attachments/assets/62ffb3e4-5f6d-4cdf-9b50-d45938cfbc62" />
+<img width="700" alt="ablation_hit1" src="https://github.com/user-attachments/assets/62ffb3e4-5f6d-4cdf-9b50-d45938cfbc62" />
 
 
 | 제거한 요소 | 리랭커 사용 | 리랭커 미사용 |
@@ -505,7 +508,8 @@ BM25는 형식으로 찾는 질의를 거의 처리하지 못했습니다. 정�
 
 **결과.** BM25 단독 기준으로 hit@1이 0.338에서 0.689로, recall@5가 0.554에서 0.919로 올랐습니다(hit@1 신뢰구간 +0.230 ~ +0.473, 28승 2패). OCR 문항의 recall@5는 0.429에서 1.000이 됐습니다.
 
-![BM25 토큰화 비교](results/figures/ts1_tokenizer.png)
+<img width="700" alt="ts1_tokenizer" src="https://github.com/user-attachments/assets/2bbb7690-5185-4609-b919-a0255542b763" />
+
 
 ### 9-2. 스캔 PDF와 이미지의 텍스트 추출 실패
 
@@ -619,7 +623,8 @@ BM25는 형식으로 찾는 질의를 거의 처리하지 못했습니다. 정�
 
 **결과.** Dense 단독 기준으로 hit@1이 0.473에서 0.689로, recall@5가 0.662에서 0.865로 올랐습니다(recall@5 신뢰구간 +0.095 ~ +0.311, 17승 2패).
 
-![임베딩 모델 비교](results/figures/ts7_embedding.png)
+<img width="700" alt="ts7_embedding" src="https://github.com/user-attachments/assets/87bb464a-4e60-45ff-a92b-8c77365d5361" />
+
 
 ### 9-10. 일부 파일 변경 시의 전체 재처리
 
