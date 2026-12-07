@@ -419,47 +419,60 @@ k를 1부터 200까지 바꿔 비교한 결과 **60**으로 설정했을 때 hit
 
 ## 6. 사용 화면
 
-Streamlit 앱은 노트북 14번 셀에서 실행되고, Cloudflare 터널 주소로 접속합니다. 접속하면 먼저 비밀번호를 묻습니다.
-
 ### 6-1. 접속 비밀번호
 
-캡처_1
+<img width="700" alt="캡1" src="https://github.com/user-attachments/assets/29b79553-1bbd-4ad2-b1e8-ab546b248066" />
+
 
 ### 6-2. 첫 화면: 역할·검색 범위 설정과 예시 질문
 
-캡처_2
+<img width="700" alt="캡2" src="https://github.com/user-attachments/assets/66f4af08-452e-4604-b010-8881e1f8fbcf" />
+
 
 ### 6-3. 근거가 붙은 답변: 원문 위치와 인용 확인까지 표시
 
-캡처_3
+<img width="700" alt="캡3" src="https://github.com/user-attachments/assets/229bc8f8-ea4f-42f5-bcbe-b2f211ee12bc" />
+
 
 ### 6-4. 이어서 질문하기: 최신본 → 직전 버전 → 그보다 더 이전 버전
 
-캡처_4
+<img width="700" height="532" alt="캡4-1" src="https://github.com/user-attachments/assets/be6ba882-60eb-4744-bfa4-e3203169c2a1" />
+
+
+<img width="700" alt="캡4-2" src="https://github.com/user-attachments/assets/3d5e2c57-ebfc-4baa-bb24-aea1403a159f" />
+
+
+<img width="700" alt="캡4-3" src="https://github.com/user-attachments/assets/c78bca7a-6bed-4724-a861-b53817e0eef4" />
+
 
 ### 6-5. 패턴으로 문서 찾기: 전화번호가 들어간 문서 전체 목록
 
-캡처_5
+<img width="700" alt="캡5" src="https://github.com/user-attachments/assets/52eb9dad-2ce0-4323-9fd3-f5ada7003752" />
+
 
 ### 6-6. 오타 교정 제안: 문서에 없는 표현을 바로잡아 다시 검색
 
-캡처_6
+<img width="700" alt="캡6" src="https://github.com/user-attachments/assets/de16ac77-a596-4264-8584-bbfd961bfdc5" />
+
 
 ### 6-7. OCR 확인 필요 안내: 스캔 문서를 근거로 쓴 답변
 
-캡처_7
+<img width="700" alt="캡7" src="https://github.com/user-attachments/assets/39c4a6c4-918d-4eec-b205-abc79cc18ae6" />
+
 
 ### 6-8. 숨은 지시문이 든 메일이 함께 검색된 질문
 
-캡처_8
+<img width="700" alt="캡8" src="https://github.com/user-attachments/assets/7407b835-0f51-439f-af18-33a65880d992" />
+
 
 ### 6-9. 역할별 검색 범위: 볼 수 없는 부서의 문서는 근거로 쓰지 않음
 
-캡처_9
+<img width="700" alt="캡9" src="https://github.com/user-attachments/assets/e64fc9b7-f80e-4db9-a96e-444706963811" />
+
 
 ### 6-10. 답할 근거가 없는 질문: 추측 대신 확인 불가 안내
 
-캡처_10
+<img width="700" alt="캡10" src="https://github.com/user-attachments/assets/14044cea-bafc-444a-b08b-e0d18e0b7412" />
 
 
 ## 7. 평가 방법
