@@ -93,7 +93,7 @@ PDF, 스캔본, 엑셀, 회의록, 이미지처럼 다양한 형식의 사내 �
 - **순위 조정**: 리랭커로 다시 정렬한 뒤 질문이 가리키는 버전을 앞에 배치
 - **문서 조각**: 모든 조각 앞에 파일명·제목·시행일 접두어 추가
 
-<img width="700" alt="fig_design_effects (1)" src="https://github.com/user-attachments/assets/e0f5c3f9-820d-4f3b-a759-b07aa90fb955" />
+<img width="700" alt="fig_design_effects" src="https://github.com/user-attachments/assets/9f160dd8-9913-4c2d-902a-289a20abb602" />
 
 
 | 설계 | 역할 | 공통 조건 | 적용 전 | 적용 후 | hit@1 (전 → 후) | 95% 신뢰구간 |
