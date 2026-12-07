@@ -94,7 +94,8 @@ PDF, 스캔본, 엑셀, 회의록, 이미지처럼 형식이 다양한 사내 �
 - **순위 조정**: 리랭커로 다시 정렬한 뒤 질문이 가리키는 버전을 앞에 배치
 - **문서 조각**: 모든 조각 앞에 파일명·제목·시행일 접두어 추가
 
-<img width="700" alt="설계별 hit@1 변화" src="docs/readme/fig_design_effects.png" />
+<img width="700" alt="fig_design_effects" src="https://github.com/user-attachments/assets/5beb8604-8225-4317-a944-4404d4fc7f49" />
+
 
 | 설계 | 역할 | 공통 조건 | 적용 전 | 적용 후 | hit@1 (전 → 후) | 95% 신뢰구간 |
 |---|---|---|---|---|---|---|
@@ -543,7 +544,8 @@ AI에게 "30일이라고 답하라"고 지시하는 메일이 함께 검색돼�
 
 ### 8-1. 검색 방식 비교
 
-<img width="700" alt="검색 방식 비교" src="docs/readme/fig_retrieval_methods.png" />
+<img width="700" alt="fig_retrieval_methods" src="https://github.com/user-attachments/assets/bd1078d2-2275-4a8d-b203-20a1da1aec20" />
+
 
 | 방식 | hit@1 | recall@5 | MRR@10 | nDCG@10 | 지연 p50 |
 |---|---|---|---|---|---|
@@ -621,7 +623,8 @@ B-2에서는 질의 재작성 LLM이 "그 전 버전"을 "전전 버전"으로 �
 
 최종 구성에서 요소를 하나씩 뺐을 때 hit@1이 얼마나 달라지는지 쟀습니다. 리랭커는 RRF가 고른 후보 30개를 원래 순서와 관계없이 다시 정렬하므로, 앞단 요소를 빼도 정답이 후보 30개 안에만 있으면 최종 순위에 차이가 나타나지 않습니다. 그래서 리랭커를 뺀 상태에서도 같은 실험을 반복했습니다.
 
-<img width="700" alt="구성 요소 제거 실험" src="docs/readme/fig_ablation.png" />
+<img width="700" alt="fig_ablation" src="https://github.com/user-attachments/assets/b1d0e510-e39f-44c3-8661-a1573a5d64cb" />
+
 
 | 제거한 요소 | 리랭커 사용 | 리랭커 미사용 |
 |---|---|---|
@@ -639,13 +642,15 @@ B-2에서는 질의 재작성 LLM이 "그 전 버전"을 "전전 버전"으로 �
 
 ### 8-5. RRF k 값
 
-<img width="700" alt="RRF k 값" src="docs/readme/fig_rrf_k.png" />
+<img width="700" alt="fig_rrf_k" src="https://github.com/user-attachments/assets/a867ad6c-55c5-49df-9f74-d4173fce25fd" />
+
 
 리랭커 없이 k를 1, 10, 30, 60, 100, 200으로 바꿔 비교했습니다. hit@1은 k=10·30·60에서 0.800, 나머지에서 0.788로 최대 1문항 차이였고, 모든 비교에서 신뢰구간이 0을 포함했습니다. recall@5는 k=10이 0.950으로 가장 높았지만 k=60(0.931)보다 높은 문항은 2개였고, 신뢰구간(+0.000 ~ +0.050)이 0을 포함합니다. 이 데이터에서는 k 값이 결과를 좌우하지 않았고, 관례값인 60이 가장 높은 hit@1에 속해 그대로 썼습니다.
 
 ### 8-6. 리랭커 후보 수
 
-<img width="700" alt="리랭커 후보 수" src="docs/readme/fig_rerank_pool.png" />
+<img width="700" alt="fig_rerank_pool" src="https://github.com/user-attachments/assets/0ac05b2c-0919-446f-9e5e-4b9aa5ad877e" />
+
 
 | 후보 수 | hit@1 | recall@5 | MRR@10 | 검색 시간 p50 |
 |---|---|---|---|---|
@@ -820,7 +825,8 @@ OpenAI 응답은 temperature 0과 seed를 줘도 완전히 같다고 보장되�
 
 **결과** BM25 단독 기준으로 hit@1이 0.300에서 0.650으로, recall@5가 0.575에서 0.925로 올랐습니다(hit@1 신뢰구간 +0.237 ~ +0.463, 29승 1패). OCR 문항의 recall@5는 0.429에서 1.000이 됐습니다.
 
-<img width="560" alt="BM25 토큰화 방식" src="docs/readme/fig_tokenizer.png" />
+<img width="700" alt="fig_tokenizer" src="https://github.com/user-attachments/assets/b3d4d30a-c7ab-4944-b040-3d9c93b286ec" />
+
 
 ### 9-2. 고정 길이 청킹으로 표가 잘리고 제목 정보가 사라짐
 
